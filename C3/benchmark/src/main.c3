@@ -18,5 +18,17 @@ fn int main(String[] args)
 	io::printn("");
 
 
+	io::printn("Perfect Numbers");
+	io::printn("---------------");
+	io::printn("TODO...");
+	io::printn("");
+
+
+	io::printn("Mandelbrot Set");
+	io::printn("--------------");
+	io::printn("TODO...");
+	io::printn("");
+
+
 	return 0;
 }
