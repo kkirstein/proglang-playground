@@ -70,17 +70,17 @@ fn void t_fib_big() @test
 
 
 // Benchmarking the Fibonacci functions
-fn void b_fib_naive() @benchmark
+fn void benchmark_fib_naive() @benchmark
 {
 	int result = fib_naive(20);
 }
 
-fn void b_fib() @benchmark
+fn void benchmark_fib() @benchmark
 {
 	int result = fib(20);
 }
 
-fn void b_fib_big() @benchmark
+fn void benchmark_fib_big() @benchmark
 {
 	BigInt result = fib_big(20);
 }
