@@ -63,6 +63,6 @@ fn void t_perfect_numbers() @test
 // benchmarking the perfect number functions
 fn void benchmark_perfect_numbers() @benchmark
 {
-	List{int} perfects = perfect_numbers(100);
+	List{int} perfects = perfect_numbers(1000);
 	defer perfects.free();
 }

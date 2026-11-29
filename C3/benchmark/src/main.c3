@@ -20,7 +20,8 @@ fn int main(String[] args)
 
 	io::printn("Perfect Numbers");
 	io::printn("---------------");
-	io::printn("TODO...");
+	io::printfn("perfect_numbers(10000) = %s", perfect_numbers::perfect_numbers(10000));
+
 	io::printn("");
 
 
